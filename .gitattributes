@@ -1,0 +1,2 @@
+# abapGit serializes objects byte for byte: store every file exactly as exported
+* -text

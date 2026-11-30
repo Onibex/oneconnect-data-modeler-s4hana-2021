@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_NROB" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <ATTRIBUTES>
+    <OBJECT>ZONR_ENTIT</OBJECT>
+    <DOMLEN>ZONDO_ID</DOMLEN>
+    <PERCENTAGE>80.0</PERCENTAGE>
+    <CHANGED_AT>20261027170644.180864</CHANGED_AT>
+    <UNAME>DDIC</UNAME>
+    <UDATE>2026-10-25</UDATE>
+    <UTIME>01:12:28</UTIME>
+    <ENAME>DDIC</ENAME>
+    <EDATE>2026-09-26</EDATE>
+    <ETIME>17:52:51</ETIME>
+   </ATTRIBUTES>
+   <TEXT>
+    <LANGU>E</LANGU>
+    <OBJECT>ZONR_ENTIT</OBJECT>
+    <TXT>Entity for One Connect</TXT>
+    <TXTSHORT>ID for Entity</TXTSHORT>
+    <EDATE>2025-05-27</EDATE>
+    <ETIME>04:09:48</ETIME>
+   </TEXT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

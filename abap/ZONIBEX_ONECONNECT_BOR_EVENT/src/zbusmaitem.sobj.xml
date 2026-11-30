@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <VERB>CHANGED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0002</EDITORDER>
+     <EDITELEM>changed</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <VERB>CREATED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>created</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <VERB>MAINTENANCEITEM</VERB>
+     <VERBTYPE>K</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>MaintenanceItem</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <REFSTRUCT>MPOS</REFSTRUCT>
+     <REFFIELD>WAPOS</REFFIELD>
+     <ELEMTYPE>E</ELEMTYPE>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTOL>
+    <SWOTOL>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <AREA>*ROOT</AREA>
+     <AREACLASS>04</AREACLASS>
+     <MAINENTRY>X</MAINENTRY>
+    </SWOTOL>
+   </SWOTOL>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CHANGED</VERB>
+     <DESCRIPT>Mainte item changed</DESCRIPT>
+     <SHORTTEXT>Maintenance item changed</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CREATED</VERB>
+     <DESCRIPT>Mainte item created</DESCRIPT>
+     <SHORTTEXT>Maintenance item created</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUSMAITEM</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>MAINTENANCEITEM</VERB>
+     <DESCRIPT>Maintenance Item</DESCRIPT>
+     <SHORTTEXT>Maintenance item</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZBUSMAITEM</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>E</ACTIVELANG>
+     <PROGNAME>ZONBO_MNIT</PROGNAME>
+     <EDITELEM>ZBUSMAITEM</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <APPLIC>I</APPLIC>
+     <CREA_REL>758</CREA_REL>
+     <CHAN_REL>758</CHAN_REL>
+     <VERSION>758</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>16</KEYLENGTH>
+     <MODELONLY>R</MODELONLY>
+     <REL_REL>758</REL_REL>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZBUSMAITEM</NAME>
+     <LANGUAGE>E</LANGUAGE>
+     <NTEXT>Maintenance Item</NTEXT>
+     <STEXT>Maintenance Item</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

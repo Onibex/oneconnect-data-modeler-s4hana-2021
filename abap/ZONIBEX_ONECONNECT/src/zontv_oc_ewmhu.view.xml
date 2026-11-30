@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_VIEW" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD25V>
+    <VIEWNAME>ZONTV_OC_EWMHU</VIEWNAME>
+    <AS4LOCAL>A</AS4LOCAL>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <AGGTYPE>V</AGGTYPE>
+    <ROOTTAB>/SCWM/HUHDR</ROOTTAB>
+    <DDTEXT>EWM HUHDR</DDTEXT>
+    <VIEWCLASS>D</VIEWCLASS>
+    <VIEWGRANT>R</VIEWGRANT>
+   </DD25V>
+   <DD26V_TABLE>
+    <DD26V>
+     <VIEWNAME>ZONTV_OC_EWMHU</VIEWNAME>
+     <TABNAME>/SCWM/HUHDR</TABNAME>
+     <TABPOS>0001</TABPOS>
+     <FORTABNAME>/SCWM/HUHDR</FORTABNAME>
+    </DD26V>
+   </DD26V_TABLE>
+   <DD27P_TABLE>
+    <DD27P>
+     <VIEWFIELD>HUIDENT</VIEWFIELD>
+     <TABNAME>/SCWM/HUHDR</TABNAME>
+     <FIELDNAME>HUIDENT</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <LOGFLAG>X</LOGFLAG>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>LGNUM</VIEWFIELD>
+     <TABNAME>/SCWM/HUHDR</TABNAME>
+     <FIELDNAME>LGNUM</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <SHLPORIGIN>D</SHLPORIGIN>
+     <SHLPNAME>/SCWM/SH_LGNUM</SHLPNAME>
+     <SHLPFIELD>LGNUM</SHLPFIELD>
+     <LOGFLAG>X</LOGFLAG>
+    </DD27P>
+   </DD27P_TABLE>
+  </asx:values>
+ </asx:abap>
+</abapGit>

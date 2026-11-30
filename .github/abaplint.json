@@ -1,0 +1,33 @@
+{
+  "global": {
+    "files": "/../abap/**/*.*",
+    "exclude": [],
+    "noIssues": []
+  },
+  "dependencies": [],
+  "syntax": {
+    "version": "v756",
+    "errorNamespace": "^(Z|Y|LCL_|TY_|LIF_)",
+    "globalConstants": [],
+    "globalMacros": [
+      "BEGIN_DATA",
+      "END_DATA",
+      "BEGIN_METHOD",
+      "END_METHOD"
+    ]
+  },
+  "rules": {
+    "parser_error": true,
+    "avoid_use": {
+      "break": true,
+      "define": false,
+      "statics": false,
+      "defaultKey": false,
+      "testSeams": false,
+      "describeLines": false,
+      "exportToMemory": false,
+      "exportToDatabase": false,
+      "exclude": []
+    }
+  }
+}

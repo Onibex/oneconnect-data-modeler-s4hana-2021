@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <VERB>CHANGED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0002</EDITORDER>
+     <EDITELEM>changed</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <VERB>CREATED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>created</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <VERB>MEASUREMENTDOCUMENT</VERB>
+     <VERBTYPE>K</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>MeasurementDocument</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <REFSTRUCT>IMRG</REFSTRUCT>
+     <REFFIELD>MDOCM</REFFIELD>
+     <ELEMTYPE>E</ELEMTYPE>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTOL>
+    <SWOTOL>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <AREA>*ROOT</AREA>
+     <AREACLASS>04</AREACLASS>
+     <MAINENTRY>X</MAINENTRY>
+    </SWOTOL>
+   </SWOTOL>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CHANGED</VERB>
+     <DESCRIPT>Measu Doc Changed</DESCRIPT>
+     <SHORTTEXT>Measu Doc Changed</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CREATED</VERB>
+     <DESCRIPT>Measu Doc Created</DESCRIPT>
+     <SHORTTEXT>Measurement Doc - Created</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUSMEADOC</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>MEASUREMENTDOCUMENT</VERB>
+     <DESCRIPT>Measurement document</DESCRIPT>
+     <SHORTTEXT>Measurement Document</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZBUSMEADOC</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>E</ACTIVELANG>
+     <PROGNAME>ZONBO_MEDO</PROGNAME>
+     <EDITELEM>ZBUSMEADOC</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <APPLIC>I</APPLIC>
+     <CREA_REL>758</CREA_REL>
+     <CHAN_REL>758</CHAN_REL>
+     <VERSION>758</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>20</KEYLENGTH>
+     <MODELONLY>R</MODELONLY>
+     <REL_REL>758</REL_REL>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZBUSMEADOC</NAME>
+     <LANGUAGE>E</LANGUAGE>
+     <NTEXT>Measurement Document</NTEXT>
+     <STEXT>Measurement Document</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

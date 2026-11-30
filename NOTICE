@@ -1,0 +1,32 @@
+Onibex OneConnect Data Modeler for SAP S/4HANA 2021 — ABAP source code (abapGit)
+Copyright (c) 2026 Onibex, LLC. All rights reserved.
+
+This product is source-available under LICENSE (PolyForm Strict License 1.0.0,
+with an evaluation of less than 32 consecutive calendar days under
+PolyForm Free Trial License 1.0.0). It is not open source. Commercial use
+requires a separate license — see COMMERCIAL-LICENSE.md (contact@onibex.com).
+
+Third-party components listed in THIRD-PARTY-NOTICES.md keep their own
+licenses and are not covered by the Onibex commercial license. Nothing here
+relicenses them.
+
+This product includes software from SAP/abap-to-json
+(https://github.com/SAP/abap-to-json), modified by Onibex, LLC as the class
+ZONCL_UI2_CL_JSON. Copyright (c) 2013-2023 SAP SE or an SAP affiliate company
+and abap-to-json contributors. Licensed under the Apache License, Version 2.0;
+full text in THIRD-PARTY-NOTICES.md.
+
+THIRD-PARTY-NOTICES.md also lists the tools used to install and check the
+ABAP code (abapGit, abaplint), which are not included.
+
+Apache Kafka and the Kafka logo are trademarks of the Apache Software
+Foundation. SAP, SAP S/4HANA, SAP GUI, ABAP and other SAP products and
+services mentioned herein, as well as their respective logos, are trademarks
+or registered trademarks of SAP SE (or an SAP affiliate company) in Germany
+and other countries. Microsoft and Excel are trademarks of the Microsoft group
+of companies. "Onibex", "OneConnect", "Onibex OneConnect",
+"Onibex OneConnect Data Modeler", and the Onibex logos are trademarks of
+Onibex, LLC. Other product and company names mentioned (e.g., GitHub) are
+trademarks of their respective owners; used for identification only. Onibex
+is an independent company and is not endorsed by, sponsored by, or affiliated
+with the Apache Software Foundation, SAP SE, or Microsoft Corporation.

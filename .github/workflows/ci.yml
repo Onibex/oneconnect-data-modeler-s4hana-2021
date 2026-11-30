@@ -1,0 +1,69 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA 2021.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+name: ci
+
+# Both triggers run without path filters. A required status check that is
+# filtered by path never reports on a pull request outside those paths, and
+# such a pull request would wait for it indefinitely.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # ABAP syntax, for the release this edition runs on: SAP_BASIS 756
+  # (SAP S/4HANA 2021). abaplint checks the grammar, not types or activation;
+  # activation in an SAP system remains the final check.
+  #
+  # .github/abaplint.json:
+  #   - parser_error fails on any statement the parser does not understand.
+  #   - avoid_use, with only its break option on, fails on any BREAK or
+  #     BREAK-POINT statement in any file. Its exclude list stays empty: no
+  #     file is exempt.
+  #   - globalMacros declares BEGIN_DATA, END_DATA, BEGIN_METHOD and END_METHOD,
+  #     macros of the business object implementation programs that come from SAP
+  #     includes the parser cannot see.
+  #
+  # The CLI version is pinned, so a new abaplint release cannot change the
+  # result of a commit that did not change.
+  abaplint:
+    name: ABAP syntax (abaplint, ABAP 7.56)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Parse the ABAP sources
+        run: npx --yes @abaplint/cli@2.120.70 .github/abaplint.json
+
+  # Links, English/Spanish parity and content hygiene (scripts/repo_checks.py):
+  # every relative link resolves, docs/en and docs/es hold the same pages with
+  # the same structure, and no file carries transport numbers, addresses, host
+  # names or user literals of a particular SAP landscape.
+  repository:
+    name: Links, parity and content
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Relative links resolve
+        run: python scripts/repo_checks.py links
+      - name: English and Spanish pages match
+        run: python scripts/repo_checks.py parity
+      - name: No environment data or stray files
+        run: python scripts/repo_checks.py content

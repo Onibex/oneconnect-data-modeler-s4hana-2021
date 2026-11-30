@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUS1031</OBJTYPE>
+     <VERB>CHANGED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0002</EDITORDER>
+     <EDITELEM>changed</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZBUS1031</OBJTYPE>
+     <VERB>CREATED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>758</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>created</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUS1031</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CHANGED</VERB>
+     <DESCRIPT>ActivityType Changed</DESCRIPT>
+     <SHORTTEXT>Activity Type Changed</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZBUS1031</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CREATED</VERB>
+     <DESCRIPT>ActivityType Created</DESCRIPT>
+     <SHORTTEXT>Activity Type Created</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZBUS1031</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>E</ACTIVELANG>
+     <PARENT>BUS1031</PARENT>
+     <PROGNAME>ZONBO_1031</PROGNAME>
+     <EDITELEM>ZBUS1031</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <EPRIATTRIB>Name</EPRIATTRIB>
+     <APPLIC>K</APPLIC>
+     <CREA_REL>758</CREA_REL>
+     <CHAN_REL>758</CHAN_REL>
+     <VERSION>758</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>10</KEYLENGTH>
+     <MODELONLY>R</MODELONLY>
+     <REL_REL>758</REL_REL>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZBUS1031</NAME>
+     <LANGUAGE>E</LANGUAGE>
+     <NTEXT>Activity Type</NTEXT>
+     <STEXT>Activity Type</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

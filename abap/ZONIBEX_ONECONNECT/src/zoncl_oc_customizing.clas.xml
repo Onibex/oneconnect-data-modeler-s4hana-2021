@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Customizing objects for One Connect</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+   </VSEOCLASS>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>CONSTRUCTOR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>CONSTRUCTOR</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GT_COLUMNS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Column Definition for One Connect.</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GT_COLUMNS_ALV</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Table type for ALV</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GT_RELATIONS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Table type for Relations table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GT_TABLES</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>One Connect Relationship for Business Objects</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GV_ANY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Truth Value: True/False</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GV_BUSINESS_PROC</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Business Process</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GV_DFIES_MANDT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>DD Interface: Table Fields for DDIF_FIELDINFO_GET</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GV_DOMAINV</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Domain</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_CUSTOMIZING</CLSNAME>
+     <CMPNAME>GV_FORCE_ALIAS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Boolean Variable (X = True, - = False, Space = Unknown)</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

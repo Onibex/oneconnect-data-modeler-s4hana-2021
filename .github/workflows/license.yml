@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA 2021.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+name: license
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # Every file Onibex wrote carries the full license header, no file Onibex did
+  # not write carries it, the third-party class carries its own notice, and at
+  # least MIN_COVERED files are signed
+  # (scripts/license_headers.py). The abapGit XML files carry no SAP
+  # documentation and no translations other than English and Spanish
+  # (scripts/xml_provenance.py).
+  license-headers:
+    name: License headers and XML content
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify license headers
+        run: python scripts/license_headers.py --check
+      - name: Verify that the XML files carry no SAP documentation or extra translations
+        run: python scripts/xml_provenance.py
+
+  # gitleaks with its default rules (.gitleaks.toml) and the reviewed
+  # exceptions in .gitleaksignore, one fingerprint per finding. A pull request
+  # scans its own commits; a push to main scans the whole history.
+  secret-scanning:
+    name: Secret scanning
+    runs-on: ubuntu-latest
+    env:
+      GITLEAKS_IMAGE: zricethezav/gitleaks:v8.28.0
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan the commits of the pull request
+        if: github.event_name == 'pull_request'
+        run: |
+          docker run --rm -v "$PWD:/repo" "$GITLEAKS_IMAGE" \
+            detect --source /repo --redact --no-banner --verbose \
+            --config /repo/.gitleaks.toml \
+            --gitleaks-ignore-path /repo \
+            --log-opts "--no-merges ${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
+      - name: Scan the full history
+        if: github.event_name == 'push'
+        run: |
+          docker run --rm -v "$PWD:/repo" "$GITLEAKS_IMAGE" \
+            detect --source /repo --redact --no-banner --verbose \
+            --config /repo/.gitleaks.toml \
+            --gitleaks-ignore-path /repo

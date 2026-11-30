@@ -1,0 +1,29 @@
+# Reviewed exceptions for the `Secret scanning` job in .github/workflows/license.yml.
+#
+# One entry per finding, each with a comment above it that says what it is, why
+# it is allowed and the date it was recorded. No wildcards, no whole paths, no
+# bare rule ids: a blanket exception turns the job green without checking.
+#
+# Each entry is a gitleaks fingerprint in its three-part form:
+#
+#     <file path>:<rule id>:<line number>
+#
+# Without a commit, the entry holds in every commit where that line carries that
+# finding. Copy the file path, rule id and line number from the job output (the
+# values are redacted there) and leave out the commit that precedes them. The
+# entry matches by line number: when an edit moves the line, a scan of the tree
+# (`gitleaks dir`) and any later commit that touches the line report the finding
+# again under its new number. Review it again and update the entry.
+#
+# For a real finding, always in this order:
+#
+#   1. Rotate the credential. That is the remediation.
+#   2. Then record the finding here, with the commit and the date of rotation.
+#
+# An entry recorded before rotation hides a live credential and reads like a
+# harmless one.
+#
+# For a false positive, say so in the comment and do not quote the value:
+# quoting it would make the comment a finding of its own.
+
+# ── Entries ──────────────────────────────────────────────────────────────────

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Onibex OneConnect Data Modeler for SAP S/4HANA 2021">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08152f"/>
+      <stop offset="0.45" stop-color="#0d2b6e"/>
+      <stop offset="1" stop-color="#12327f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.82" cy="0.75" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a7ab5"/>
+      <stop offset="0.5" stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#d69e2e"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <rect width="1280" height="320" fill="url(#glow2)"/>
+
+  <!-- data streaming out of SAP, drawn faintly above and below the text -->
+  <g stroke="#7fb0ff" stroke-opacity="0.30" fill="none" stroke-width="1.25">
+    <path d="M880 40 C 980 40, 1020 70, 1120 70 S 1230 52, 1280 52"/>
+    <path d="M880 62 C 990 62, 1030 96, 1140 96 S 1240 80, 1280 80"/>
+    <path d="M880 84 C 1000 84, 1040 118, 1150 118 S 1245 106, 1280 106"/>
+    <path d="M960 276 C 1050 276, 1090 262, 1170 262 S 1250 272, 1280 272"/>
+    <path d="M980 298 C 1070 298, 1110 284, 1190 284 S 1255 294, 1280 294"/>
+  </g>
+  <g fill="#9ec5ff" fill-opacity="0.62">
+    <circle cx="880" cy="40" r="4"/><circle cx="1120" cy="70" r="5"/>
+    <circle cx="880" cy="62" r="4"/><circle cx="1140" cy="96" r="4.5"/>
+    <circle cx="880" cy="84" r="4"/><circle cx="1150" cy="118" r="4"/>
+    <circle cx="960" cy="276" r="4"/><circle cx="1170" cy="262" r="4.5"/>
+    <circle cx="980" cy="298" r="4"/><circle cx="1190" cy="284" r="4"/>
+  </g>
+  <g fill="#e8f1ff" fill-opacity="0.9">
+    <circle cx="1030" cy="76" r="6.5"/><circle cx="1085" cy="268" r="5.5"/>
+  </g>
+
+  <!-- Onibex mark -->
+  <g transform="translate(78 96) scale(1.18)">
+    <g fill="#60a5fa" opacity="0.45" filter="url(#soft)">
+      <rect x="42" y="0" width="16" height="14" rx="3"/>
+      <path fill-rule="evenodd" d="M28 13 L72 13 L95 36 L95 76 L72 99 L28 99 L5 76 L5 36 Z M34 31 L66 31 A11 11 0 0 1 77 42 L77 70 A11 11 0 0 1 66 81 L34 81 A11 11 0 0 1 23 70 L23 42 A11 11 0 0 1 34 31 Z"/>
+    </g>
+    <g fill="#ffffff">
+      <rect x="42" y="0" width="16" height="14" rx="3"/>
+      <path fill-rule="evenodd" d="M28 13 L72 13 L95 36 L95 76 L72 99 L28 99 L5 76 L5 36 Z M34 31 L66 31 A11 11 0 0 1 77 42 L77 70 A11 11 0 0 1 66 81 L34 81 A11 11 0 0 1 23 70 L23 42 A11 11 0 0 1 34 31 Z"/>
+    </g>
+  </g>
+
+  <g font-family="Segoe UI, system-ui, -apple-system, sans-serif">
+    <text x="252" y="122" font-size="19" letter-spacing="7.5" fill="#7ea6f0" font-weight="600">ONIBEX</text>
+    <text x="249" y="212" font-size="76" font-weight="700" letter-spacing="1" fill="#ffffff">OneConnect</text>
+    <rect x="706" y="128" width="2" height="92" fill="#5b86d0" opacity="0.55"/>
+    <text x="742" y="164" font-size="31" font-weight="400" fill="#d3e2fb" letter-spacing="0.2">Data Modeler</text>
+    <text x="742" y="198" font-size="23" font-weight="700" fill="#60a5fa">for SAP S/4HANA 2021</text>
+    <text x="742" y="230" font-size="18" fill="#8fb2e8">Design SAP Data Products inside your SAP system.</text>
+  </g>
+
+  <rect x="0" y="314" width="1280" height="6" fill="url(#rule)" opacity="0.9"/>
+</svg>

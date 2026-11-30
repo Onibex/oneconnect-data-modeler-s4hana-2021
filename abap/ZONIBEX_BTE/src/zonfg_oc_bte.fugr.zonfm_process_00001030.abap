@@ -1,0 +1,39 @@
+FUNCTION zonfm_process_00001030.
+*"----------------------------------------------------------------------
+*"*"Local Interface:
+*"  IMPORTING
+*"     VALUE(I_BKDF) LIKE  BKDF STRUCTURE  BKDF
+*"     VALUE(I_UF05A) LIKE  UF05A STRUCTURE  UF05A
+*"     VALUE(I_XVBUP) LIKE  OFIWA-XVBUP DEFAULT 'X'
+*"  TABLES
+*"      T_AUSZ1 STRUCTURE  AUSZ1 OPTIONAL
+*"      T_AUSZ2 STRUCTURE  AUSZ2 OPTIONAL
+*"      T_AUSZ3 STRUCTURE  AUSZ_CLR OPTIONAL
+*"      T_BKP1 STRUCTURE  BKP1
+*"      T_BKPF STRUCTURE  BKPF
+*"      T_BSEC STRUCTURE  BSEC
+*"      T_BSED STRUCTURE  BSED
+*"      T_BSEG STRUCTURE  BSEG
+*"      T_BSET STRUCTURE  BSET
+*"      T_BSEU STRUCTURE  BSEU
+*"----------------------------------------------------------------------
+
+
+  CONSTANTS: c_btep    TYPE zonta_obj_oc-cdobjectcl VALUE 'BTE_PROCESS',
+             c_process TYPE zonta_obj_oc-objtype    VALUE '00001030'.
+
+*DO . ENDDO.
+  SELECT SINGLE *
+    INTO @DATA(ls_obj_oc)
+    FROM zonta_obj_oc
+    WHERE cdobjectcl = @c_btep
+      AND objtype    = @c_process.
+  IF sy-subrc = 0.
+    CALL FUNCTION 'ZONFM_BTE_PROCESS_ACCTDOC' in UPDATE TASK
+      EXPORTING
+        iv_process = c_process
+      TABLES
+        t_bkpf     = t_bkpf[].
+
+  ENDIF.
+ENDFUNCTION.

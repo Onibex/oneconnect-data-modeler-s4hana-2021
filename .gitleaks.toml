@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA 2021.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+# Configuration of the `Secret scanning` job in .github/workflows/license.yml.
+#
+# Its only purpose: .gitleaksignore records findings, so every entry in it looks
+# like a finding. Scanning that file would report each entry again.
+
+[extend]
+# All default rules stay on. This file removes one path from the scan and must
+# never be used to replace or narrow the rule set.
+useDefault = true
+
+[allowlist]
+description = "The allowlist file itself is not scanned"
+paths = [
+  # This one file only, anchored at both ends: not a folder, not a pattern.
+  '''^\.gitleaksignore$''',
+]

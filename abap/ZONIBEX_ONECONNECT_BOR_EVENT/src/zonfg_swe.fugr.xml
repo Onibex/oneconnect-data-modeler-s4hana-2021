@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>Event Manager</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZONFG_SWETOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZONFG_SWE</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>ZONFM_SWE_CD_OBJTYPE_FB</FUNCNAME>
+     <SHORT_TEXT>Template für einen Objekttyp-Funktionsbaustein bei der Änderungsbelegkopp.</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>CHANGEDOCUMENT_HEADER</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>CDHDR</TYP>
+      </RSIMP>
+     </IMPORT>
+     <CHANGING>
+      <RSCHA>
+       <PARAMETER>OBJECTTYPE</PARAMETER>
+       <TYP>SIBFOTYPE</TYP>
+      </RSCHA>
+     </CHANGING>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>CHANGEDOCUMENT_POSITION</PARAMETER>
+       <DBSTRUCT>CDPOS</DBSTRUCT>
+       <OPTIONAL>X</OPTIONAL>
+      </RSTBL>
+     </TABLES>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>CHANGEDOCUMENT_HEADER</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Change document header</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>CHANGEDOCUMENT_POSITION</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Change document items</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJECTTYPE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Type &amp; Category of Objects in Persistent Object References</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

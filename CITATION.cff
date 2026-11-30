@@ -1,0 +1,34 @@
+# NOTE: 'license:' is intentionally omitted — the CFF 1.2.0 schema only accepts
+# identifiers from the official SPDX License List, and PolyForm Strict 1.0.0 /
+# PolyForm Free Trial 1.0.0 are not on it. 'license-url' is the CFF field designed
+# for that case; the SPDX LicenseRef- identifiers belong in source headers, SBOMs
+# and LICENSE — never in this field.
+# Validate before committing:  pipx run cffconvert --validate
+cff-version: 1.2.0
+message: "If you reference this project, please cite it as below."
+title: "Onibex OneConnect Data Modeler for SAP S/4HANA 2021 — ABAP source code (abapGit)"
+abstract: >-
+  ABAP source code of the Onibex OneConnect Data Modeler for SAP S/4HANA
+  2021: three abapGit packages to define data products from SAP tables and
+  send them as JSON messages, in batch or in real time (BOR events and
+  Business Transaction Events), to REST or Apache Kafka® destinations. Bilingual
+  documentation (English/Spanish).
+type: software
+authors:
+  - name: "Onibex, LLC"
+    website: "https://onibex.com"
+license-url: "https://polyformproject.org/licenses/strict/1.0.0"
+version: "1.0.0"
+url: "https://onibex.com"
+repository-code: "https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021"
+keywords:
+  - oneconnect
+  - data-modeler
+  - sap
+  - sap-s4hana
+  - abap
+  - abapgit
+  - bor-events
+  - business-transaction-events
+  - data-products
+  - real-time-data

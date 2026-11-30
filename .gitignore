@@ -1,0 +1,6 @@
+# Raw abapGit export archives (the repository holds the unzipped structure)
+*.zip
+
+# Local configuration and secrets
+.env
+.claude/

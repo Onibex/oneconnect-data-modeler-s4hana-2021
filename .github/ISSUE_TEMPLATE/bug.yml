@@ -1,0 +1,76 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA 2021.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+name: Bug
+description: The OneConnect Data Modeler behaves differently from what its documentation says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you paste anything, take out customer names, system IDs, clients, users,
+        host names and business data. To report a security vulnerability, do not use this
+        form: follow [SECURITY.md](../blob/main/SECURITY.md).
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected behavior and actual behavior
+      description: Describe what happens and what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Transaction or program …
+        2. Entity and the event or job that sends it …
+        3. …
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Entity definition (ZONT_ONECM)
+        - Batch sending
+        - Real-time sending from business object (BOR) events (ZONIBEX_ONECONNECT_BOR_EVENT)
+        - Business Transaction Events (ZONIBEX_BTE)
+        - Parameters (ZONT_OC_PARAM), application log or reprocessing
+        - Installation with abapGit
+        - Other or not sure
+    validations:
+      required: true
+
+  - type: input
+    id: release
+    attributes:
+      label: SAP release
+      placeholder: e.g. SAP_BASIS 756, S4CORE 106
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Application log (SLG1, object ZONI_OC) or short dump (ST22)
+      description: The log messages, or the error analysis and source position of the dump.
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Version of this repository
+      placeholder: e.g. a release tag or a commit
+    validations:
+      required: false

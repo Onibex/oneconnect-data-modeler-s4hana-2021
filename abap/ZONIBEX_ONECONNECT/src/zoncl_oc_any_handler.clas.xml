@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZONCL_OC_ANY_HANDLER</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>KDOC Handler for One Connect</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+   </VSEOCLASS>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_ANY_HANDLER</CLSNAME>
+     <CMPNAME>GV_PROG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ABAP Program: Current Master Program</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_ANY_HANDLER</CLSNAME>
+     <CMPNAME>GV_RECORDS_FM</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Num30</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_ANY_HANDLER</CLSNAME>
+     <CMPNAME>GV_SIZE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Num30</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CLSNAME>ZONCL_OC_ANY_HANDLER</CLSNAME>
+     <CMPNAME>RESPON_FM_PARALLEL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>method to get respond from fm in separate task</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

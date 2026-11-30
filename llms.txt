@@ -1,0 +1,53 @@
+# Onibex OneConnect Data Modeler for SAP S/4HANA 2021 — ABAP source code (abapGit)
+
+> ABAP source code in abapGit format of the OneConnect Data Modeler for SAP S/4HANA 2021: three packages (401 objects) to define data products from SAP tables and send them as JSON messages, in batch or in real time, to REST or Apache Kafka® destinations. Source-available, not open source (PolyForm Strict 1.0.0 or PolyForm Free Trial 1.0.0); a commercial license is available from Onibex. Documentation in English and Spanish.
+
+## Start here
+
+- [README](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/README.md): what the repository contains, packages, quick start, FAQ and license.
+- [Overview](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/01-overview/README.md): what the OneConnect Data Modeler is, its packages and the SAP requirements.
+- [Importing the packages with abapGit](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/02-installation/01-import-with-abapgit.md): requirements, import order and steps.
+- [License](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/LICENSE): PolyForm Strict 1.0.0 or PolyForm Free Trial 1.0.0.
+- [Commercial license](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/COMMERCIAL-LICENSE.md): production and commercial use.
+
+## Documentation (English)
+
+- [Documentation index](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/README.md)
+- [Overview](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/01-overview/README.md)
+- [Installation](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/02-installation/README.md)
+- [Importing the packages with abapGit](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/02-installation/01-import-with-abapgit.md)
+- [Steps after the import](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/02-installation/02-post-installation.md)
+- [User manuals](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/03-user-manuals/README.md)
+- [Reference](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/README.md)
+- [ZONIBEX_ONECONNECT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/01-zonibex-oneconnect.md)
+- [ZONIBEX_ONECONNECT_BOR_EVENT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/02-zonibex-oneconnect-bor-event.md)
+- [ZONIBEX_BTE](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/03-zonibex-bte.md)
+- [Object list](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/04-object-list/README.md)
+- [Object list: ZONIBEX_ONECONNECT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/04-object-list/zonibex-oneconnect.md)
+- [Object list: ZONIBEX_ONECONNECT_BOR_EVENT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/04-object-list/zonibex-oneconnect-bor-event.md)
+- [Object list: ZONIBEX_BTE](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/en/04-reference/04-object-list/zonibex-bte.md)
+
+## Documentación (español)
+
+- [Índice de la documentación](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/README.md)
+- [Descripción general](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/01-overview/README.md)
+- [Instalación](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/02-installation/README.md)
+- [Importar los paquetes con abapGit](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/02-installation/01-import-with-abapgit.md)
+- [Pasos después de la importación](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/02-installation/02-post-installation.md)
+- [Manuales de uso](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/03-user-manuals/README.md)
+- [Referencia](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/README.md)
+- [ZONIBEX_ONECONNECT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/01-zonibex-oneconnect.md)
+- [ZONIBEX_ONECONNECT_BOR_EVENT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/02-zonibex-oneconnect-bor-event.md)
+- [ZONIBEX_BTE](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/03-zonibex-bte.md)
+- [Lista de objetos](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/04-object-list/README.md)
+- [Lista de objetos: ZONIBEX_ONECONNECT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/04-object-list/zonibex-oneconnect.md)
+- [Lista de objetos: ZONIBEX_ONECONNECT_BOR_EVENT](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/04-object-list/zonibex-oneconnect-bor-event.md)
+- [Lista de objetos: ZONIBEX_BTE](https://github.com/Onibex/oneconnect-data-modeler-s4hana-2021/blob/main/docs/es/04-reference/04-object-list/zonibex-bte.md)
+
+## Related
+
+- [Official OneConnect manuals](https://github.com/Onibex/oneconnect-docs)
+- [Onibex Help Center](https://help.onibex.com/portal/en/kb)
+- [Onibex website](https://onibex.com)
+
+Onibex is an independent company and is not endorsed by, sponsored by, or affiliated with the Apache Software Foundation or SAP SE. SAP, SAP S/4HANA and ABAP are trademarks or registered trademarks of SAP SE; Apache Kafka is a trademark of the Apache Software Foundation.
