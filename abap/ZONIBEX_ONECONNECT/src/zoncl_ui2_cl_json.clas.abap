@@ -1,7 +1,7 @@
 * Based on class Z_UI2_JSON of SAP/abap-to-json (VERSION 16, commit 425ca0a).
 * Copyright (c) 2013-2023 SAP SE or an SAP affiliate company and abap-to-json contributors.
 * SPDX-License-Identifier: Apache-2.0 (https://github.com/SAP/abap-to-json)
-* Modified by Onibex, LLC: class renamed; unit tests not included. See THIRD-PARTY-NOTICES.md.
+* Modified by Onibex, LLC: class renamed; default of initial dates and times changed; unit tests not included. See THIRD-PARTY-NOTICES.md.
 *----------------------------------------------------------------------*
 *       CLASS ZONCL_UI2_CL_JSON DEFINITION
 *----------------------------------------------------------------------*
@@ -168,8 +168,8 @@ public section.
       !BOOL_TYPES type STRING default MC_BOOL_TYPES
       !BOOL_3STATE type STRING default MC_BOOL_3STATE
       !INITIAL_TS type STRING default `""`
-      !INITIAL_DATE type STRING default `""`
-      !INITIAL_TIME type STRING default `""` .
+      !INITIAL_DATE type STRING default `"0000-00-00"`
+      !INITIAL_TIME type STRING default `"00:00:00"` .
   class-methods BOOL_TO_TRIBOOL
     importing
       !IV_BOOL type BOOL
@@ -238,8 +238,8 @@ protected section.
   data MV_BOOL_TYPES type STRING.
   data MV_BOOL_3STATE type STRING.
   data MV_INITIAL_TS type STRING value `""`. "#EC NOTEXT
-  data MV_INITIAL_DATE type STRING value `""`. "#EC NOTEXT
-  data MV_INITIAL_TIME type STRING value `""`. "#EC NOTEXT
+  data MV_INITIAL_DATE type STRING value `"0000-00-00"`. "#EC NOTEXT
+  data MV_INITIAL_TIME type STRING value `"00:00:00"`. "#EC NOTEXT
   data MV_COMPRESS type BOOL .
   data MV_PRETTY_NAME type PRETTY_NAME_MODE .
   data MV_ASSOC_ARRAYS type BOOL .

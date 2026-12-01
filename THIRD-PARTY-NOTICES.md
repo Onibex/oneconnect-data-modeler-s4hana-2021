@@ -24,7 +24,8 @@ relicenses them.
 | `ZONCL_UI2_CL_JSON` (class, with its local implementations) | `ZONIBEX_ONECONNECT` | [SAP/abap-to-json](https://github.com/SAP/abap-to-json): class `Z_UI2_JSON`, version 16, commit `425ca0a`. Copyright (c) 2013-2023 SAP SE or an SAP affiliate company and abap-to-json contributors. | Apache License, Version 2.0 (full text below) |
 
 Modifications by Onibex, LLC: the class was renamed from `Z_UI2_JSON` to
-`ZONCL_UI2_CL_JSON`, a notice was added to its main source, and the unit tests
+`ZONCL_UI2_CL_JSON`, a notice was added to its main source, initial dates and
+times are written as `0000-00-00` and `00:00:00` by default, and the unit tests
 are not included. This component is not covered by the Onibex license (PolyForm
 Strict 1.0.0 / PolyForm Free Trial 1.0.0) or by the Onibex commercial license.
 

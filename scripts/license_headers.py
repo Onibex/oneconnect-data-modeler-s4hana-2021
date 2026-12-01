@@ -121,7 +121,7 @@ THIRD_PARTY_NOTICE = {
         "Based on class Z_UI2_JSON of SAP/abap-to-json (VERSION 16, commit 425ca0a).",
         "Copyright (c) 2013-2023 SAP SE or an SAP affiliate company and abap-to-json contributors.",
         "SPDX-License-Identifier: Apache-2.0 (https://github.com/SAP/abap-to-json)",
-        "Modified by Onibex, LLC: class renamed; unit tests not included. See THIRD-PARTY-NOTICES.md.",
+        "Modified by Onibex, LLC: class renamed; default of initial dates and times changed; unit tests not included. See THIRD-PARTY-NOTICES.md.",
     ],
 }
 EXCLUDED_PATHS = list(THIRD_PARTY_PATHS)
